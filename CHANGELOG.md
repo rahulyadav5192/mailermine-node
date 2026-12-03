@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.3.0] - 2026-12-03
+
+### Added
+
+- Analytics responses include tracking data: `analytics.engagement()` adds
+  `opens_tracked_delivered`, `clicks_tracked_delivered` and
+  `by_tracking_domain` (per custom tracking domain plus the shared host);
+  `analytics.overview()` adds `tracking` and `trackingDomains`. Open and click
+  rates now only count emails that had tracking on. The fields are optional.
+
 ## [1.2.0] - 2026-11-27
 
 ### Added
@@ -19,11 +29,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `WebhookEventPayload` type for webhook bodies, including the new `click`
   (`url`, `link_id`, `is_unique`, `clicked_at`) block on `email.clicked` and
   `open` (`is_unique`, `opened_at`) on `email.opened`.
-- Analytics responses include tracking data: `analytics.engagement()` adds
-  `opens_tracked_delivered`, `clicks_tracked_delivered` and
-  `by_tracking_domain` (per custom tracking domain plus the shared host);
-  `analytics.overview()` adds `tracking` and `trackingDomains`. Open and click
-  rates now only count emails that had tracking on. The fields are optional.
 
 ### Changed
 

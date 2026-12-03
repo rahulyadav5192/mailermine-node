@@ -52,7 +52,7 @@ const mm = new MailerMine({
   apiKey: process.env.MAILERMINE_API_KEY!,
   baseUrl: DEFAULT_BASE_URL, // https://mailermine.com/api/v1
   timeout: 30_000,
-  userAgent: 'mailermine-node/1.2.0',
+  userAgent: 'mailermine-node/1.3.0',
   maxRetries: 2,
   maxRetryDelay: 30_000,
 });
