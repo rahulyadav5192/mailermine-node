@@ -7,10 +7,10 @@
   "homepage": "https://mailermine.com",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/mailermine/mailermine-node-sdk.git"
+    "url": "git+https://github.com/rahulyadav5192/mailermine-node.git"
   },
   "bugs": {
-    "url": "https://github.com/mailermine/mailermine-node-sdk/issues"
+    "url": "https://github.com/rahulyadav5192/mailermine-node/issues"
   },
   "keywords": [
     "mailermine",
