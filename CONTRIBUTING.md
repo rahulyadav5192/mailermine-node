@@ -9,7 +9,7 @@ The `generated/` directory is reserved for the OpenAPI-generated client and must
 ## Getting started
 
 ```bash
-git clone https://github.com/mailermine/mailermine-node-sdk.git
+git clone https://github.com/rahulyadav5192/mailermine-node.git
 cd mailermine-node-sdk
 npm install
 ```
