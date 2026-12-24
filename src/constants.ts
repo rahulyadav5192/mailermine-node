@@ -1,7 +1,7 @@
 /**
  * SDK version. Keep in sync with package.json when releasing.
  */
-export const VERSION = '1.3.0';
+export const VERSION = '1.3.1';
 
 /**
  * Default MailerMine API base URL.

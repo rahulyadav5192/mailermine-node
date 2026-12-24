@@ -49,4 +49,22 @@ describe('Imports', () => {
     expect(history[1]?.body).toBeInstanceOf(FormData);
     expect(history[2]?.path).toBe('/api/v1/contacts/imports/import-1');
   });
+
+  it('sends field mappings as a CSV header to field object, keys unchanged', async () => {
+    const { client, history } = createMockClient([
+      jsonResponse(200, resourceResponse(importJob, 'Import configuration saved.')),
+    ]);
+
+    await client.imports.configure('import-1', {
+      fieldMappings: { Email: 'email', 'First Name': 'first_name', firstName: 'ignore' },
+      duplicateStrategy: 'update',
+    });
+
+    expect(history[0]?.method).toBe('POST');
+    expect(history[0]?.path).toBe('/api/v1/contacts/imports/import-1/config');
+    expect(history[0]?.body).toEqual({
+      field_mappings: { Email: 'email', 'First Name': 'first_name', firstName: 'ignore' },
+      duplicate_strategy: 'update',
+    });
+  });
 });

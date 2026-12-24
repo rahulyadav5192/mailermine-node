@@ -367,7 +367,13 @@ export interface CreateImportInput {
 }
 
 export interface ConfigureImportInput {
-  fieldMappings: JsonObject | readonly string[];
+  /**
+   * CSV column header => contact field, e.g. `{ Email: 'email', 'First name': 'first_name' }`.
+   * Targets: `email` (required), `first_name`, `last_name`, `phone`, `company`, `country`,
+   * `city`, `state`, `job_title`, `birthday`, `audience`, `tags`, `status`,
+   * `custom:<field-uuid>`, or `ignore`. Header keys are sent as written.
+   */
+  fieldMappings: Readonly<Record<string, string>>;
   duplicateStrategy?: string | null;
   defaultStatus?: string | null;
   importSource?: string | null;
