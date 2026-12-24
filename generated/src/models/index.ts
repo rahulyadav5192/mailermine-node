@@ -2660,11 +2660,11 @@ export interface CampaignValidationResponse {
  */
 export interface ConfigureContactImportRequest {
   /**
-   *
-   * @type {Array<string>}
+   * CSV column header => contact field. Targets: `email` (required), `first_name`, `last_name`, `phone`, `company`, `country`, `city`, `state`, `job_title`, `birthday`, `audience`, `tags`, `status` (also sets the subscription), `custom:<field-uuid>`, or `ignore` to skip the column.
+   * @type {{ [key: string]: string; }}
    * @memberof ConfigureContactImportRequest
    */
-  fieldMappings: Array<string>;
+  fieldMappings: { [key: string]: string };
   /**
    *
    * @type {string}
