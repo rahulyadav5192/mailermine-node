@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.3.1] - 2026-12-24
+
+### Fixed
+
+- `imports.configure()`: `fieldMappings` is typed as an object of CSV column header =>
+  contact field (`{ Email: 'email' }`), which is what the API reads. The type also
+  allowed a string array, which the API accepted but matched no column, so nothing was
+  imported; the API now rejects arrays with a 422. Regenerated from the corrected spec.
+
 ## [1.3.0] - 2026-12-03
 
 ### Added

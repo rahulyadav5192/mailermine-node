@@ -6,7 +6,7 @@
 
 Name | Type
 ------------ | -------------
-`fieldMappings` | Array&lt;string&gt;
+`fieldMappings` | { [key: string]: string; }
 `duplicateStrategy` | string
 `defaultStatus` | string
 `importSource` | string
